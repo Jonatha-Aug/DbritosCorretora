@@ -2,11 +2,12 @@ import { Link } from 'react-router-dom';
 import { company, jowDesenrolaUrl } from '../constants/company.js';
 
 const quickLinks = [
-  { label: 'Início', to: '/' },
-  { label: 'Sobre', to: '/sobre' },
-  { label: 'Planos', to: '/planos' },
-  { label: 'Simulador', to: '/simulador' },
-  { label: 'Contato', to: '/contato' },
+  { label: 'INÍCIO', to: '/' },
+  { label: 'SOBRE NÓS', to: '/sobre' },
+  { label: 'PLANOS DE SAÚDE', to: '/planos-de-saude' },
+  { label: 'SEGUROS', to: '/seguros' },
+  { label: 'CONSÓRCIOS', to: '/consorcios' },
+  { label: 'CONTATO', to: '/contato' },
 ];
 
 export default function Footer() {
@@ -19,7 +20,7 @@ export default function Footer() {
         </section>
 
         <section>
-          <h2>Contato</h2>
+          <h2>CONTATO</h2>
           <ul className="footer-list">
             <li>
               <a href={company.whatsappUrl} target="_blank" rel="noreferrer">
