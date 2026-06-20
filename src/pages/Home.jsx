@@ -6,10 +6,15 @@ export default function Home() {
     <section className="hero">
       <div className="hero-content">
         <p className="eyebrow">D Britos Corretora de Seguros</p>
-        <h1>Proteja o que importa com a D Britos Corretora de Seguros.</h1>
+
+        <h1>
+          Especialistas em Planos de Saúde para você, sua família e sua empresa.
+        </h1>
+
         <p>
-          Atendimento personalizado para encontrar o seguro ideal para você, sua família,
-          seu veículo ou sua empresa.
+          Há mais de 20 anos ajudando pessoas e empresas a encontrarem as melhores
+          soluções em planos de saúde, com atendimento humanizado, orientação
+          especializada e opções que cabem no seu momento de vida.
         </p>
 
         <div className="hero-actions">

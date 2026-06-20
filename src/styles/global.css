@@ -142,10 +142,13 @@ button {
   align-items: center;
   background:
     linear-gradient(90deg, rgba(0, 6, 66, 0.88), rgba(3, 49, 133, 0.56)),
-    url('/capa.png') center/cover;
+    url('/capa.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center 28%;
   color: var(--white);
   display: flex;
-  min-height: 580px;
+  min-height: 680px;
   padding: 80px clamp(18px, 5vw, 72px);
 }
 
@@ -959,8 +962,9 @@ button {
   }
 
   .hero {
-    min-height: 520px;
-  }
+  min-height: 520px;
+  background-position: 72% center;
+}
 
   .footer-grid {
     grid-template-columns: 1fr;

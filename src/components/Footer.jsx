@@ -4,6 +4,7 @@ import { company, jowDesenrolaUrl } from '../constants/company.js';
 const quickLinks = [
   { label: 'INÍCIO', to: '/' },
   { label: 'SOBRE NÓS', to: '/sobre' },
+  { label: 'SIMULADOR', to: '/simulador' },
   { label: 'PLANOS DE SAÚDE', to: '/planos-de-saude' },
   { label: 'SEGUROS', to: '/seguros' },
   { label: 'CONSÓRCIOS', to: '/consorcios' },
